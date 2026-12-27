@@ -1,2 +1,113 @@
-# free-vrm-avatars
-5 free original anime characters as VRM avatars, MMD models (.pmx) and VRChat packages, each with the picture or words it was made from. Commercial use allowed, credit required. Made with AI.
+# Free VRM avatars: 5 original characters, also for MMD and VRChat
+
+![The five characters side by side: singer, silver mage, fox-eared adventurer, New Year sheep girl, New Year sheep boy](images/all.jpg)
+
+Five original anime characters to download and use in VTuber streams, videos, VRChat, MikuMikuDance and games, paid work included. No account and no payment. Write **Almighty** as the credit.
+
+They were made with AI on [almighty.you](https://almighty.you/image-to-vrm), each from one picture or a few sentences. What went in is shown [below](#what-went-in-and-what-came-out), so you can judge the result yourself.
+
+## Download
+
+| | Character | VRM | MMD (.pmx) | VRChat (PC and Quest) | Triangles | Joints | Height |
+|---|---|---|---|---|---|---|---|
+| <img src="images/singer.jpg" width="110" alt="Singer with apricot twin tails in a cream and green stage dress"> | **Singer** | [singer.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/singer.vrm) (7.9 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/singer-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/singer-vrchat.zip) | 58,972 | 87 | 1.55 m |
+| <img src="images/mage.jpg" width="110" alt="Man with silver hair and round glasses in a long dark blue robe"> | **Silver mage** | [mage.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/mage.vrm) (11 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/mage-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/mage-vrchat.zip) | 59,030 | 129 | 1.81 m |
+| <img src="images/fox.jpg" width="110" alt="Fox-eared woman with short copper hair in a teal hooded jacket"> | **Fox-eared adventurer** | [fox.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/fox.vrm) (11 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/fox-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/fox-vrchat.zip) | 59,118 | 86 | 1.60 m |
+| <img src="images/sheepgirl.jpg" width="110" alt="Girl with fluffy cream hair and curled horns in a red and white kimono top and crimson skirt"> | **New Year sheep girl** | [sheepgirl.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/sheepgirl.vrm) (7.7 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/sheepgirl-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/sheepgirl-vrchat.zip) | 55,386 | 85 | 1.50 m |
+| <img src="images/sheepboy.jpg" width="110" alt="Boy with black curls and dark horns in a black haori with gold plum blossoms"> | **New Year sheep boy** | [sheepboy.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/sheepboy.vrm) (7.7 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/sheepboy-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/sheepboy-vrchat.zip) | 57,276 | 81 | 1.71 m |
+
+The two sheep are dressed for 2027, the Year of the Sheep.
+
+- **The .vrm** is VRM 0.x, the version most VTuber apps load. It has a full humanoid skeleton with every finger, blinking, the five mouth shapes A I U E O, four moods, and spring bones, so hair and loose clothes sway.
+- **The MMD zip** holds a PMX 2.0 model with standard Japanese bone names, leg and toe IK, finger bones and morphs for the eyes and mouth, so it dances to the .vmd motions you already have.
+- **The VRChat zip** holds an FBX for PC, a second one of 9,800 triangles for Quest and phones, 15 visemes, and a text file with every upload step.
+
+[`avatars.json`](avatars.json) lists all of them with their links, sizes and licence, for programs.
+
+## What you may do with them
+
+- Use them in streams, videos, pictures and games, for paid work too.
+- Change them, and pass them on.
+- Name **Almighty** as the credit.
+- Do not use them for sexual or violent content.
+
+The same terms are written into every .vrm file. The full text is in [LICENSE.md](LICENSE.md).
+
+## How to open one
+
+- **Stream with a webcam:** start VSeeFace, press *Add avatar* and choose the .vrm. In OBS, add VSeeFace as a game capture with transparency on. Warudo, VMagicMirror and 3tene load the same file.
+- **Look at one first:** drop it into this [VRM viewer](https://almighty.you/vrm-viewer). It runs in the browser and uploads nothing.
+- **Blender:** install the VRM add-on, then File, Import, VRM.
+- **Unity:** add the UniVRM package and drag the file in.
+- **MikuMikuDance:** unpack the zip, keep the pictures beside the .pmx, drag the .pmx in, then drag a .vmd onto it.
+- **VRChat:** follow the text file in the zip. You need a VRChat account with the New User rank or higher.
+
+### Load one in three.js
+
+The links work from any web page. With [three](https://www.npmjs.com/package/three) 0.188 and [@pixiv/three-vrm](https://www.npmjs.com/package/@pixiv/three-vrm) 3.7:
+
+```js
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { VRMLoaderPlugin, VRMUtils } from "@pixiv/three-vrm";
+
+const loader = new GLTFLoader();
+loader.register((parser) => new VRMLoaderPlugin(parser));
+
+const url = "https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/avatars/singer.vrm";
+const { userData: { vrm } } = await loader.loadAsync(url);
+VRMUtils.rotateVRM0(vrm); // VRM 0.x faces the other way
+scene.add(vrm.scene);
+
+// in the render loop
+vrm.expressionManager.setValue("happy", 1);
+vrm.update(clock.getDelta()); // moves the hair and clothes too
+```
+
+## What went in, and what came out
+
+| Character | Went in | Came out |
+|---|---|---|
+| Singer | <img src="images/singer-input.jpg" width="220" alt="Anime illustration of the singer, shown to the waist"> | <img src="images/singer.jpg" width="260" alt="The finished 3D singer"> |
+| Silver mage | <img src="images/mage-input.jpg" width="220" alt="Pencil portrait of the mage, shown to the chest"> | <img src="images/mage.jpg" width="260" alt="The finished 3D mage"> |
+| Fox-eared adventurer | "A cheerful young adult woman adventurer in a clean modern anime game style: short copper-orange hair, soft fox ears, teal hooded jacket with rolled sleeves, white top, cream cargo shorts, dark leggings, brown lace-up boots." | <img src="images/fox.jpg" width="260" alt="The finished 3D adventurer"> |
+
+A picture that stops at the waist is enough: the character is first drawn head to toe, from the front, the side and the back, and the 3D model is built from those drawings.
+
+What to expect: the clothes and the body are one surface, so an outfit cannot be taken off or swapped. Fine patterns are simplified.
+
+## A VRM avatar of your own character
+
+These are the ways to get from a picture to a .vrm file. We make Almighty, so read our row with that in mind. What is said about the others was read on their own pages on 25 December 2026. Prices change.
+
+| Way | Price for one avatar | Saves a .vrm | Face moves in the file | You also need |
+|---|---|---|---|---|
+| [VRoid Studio](https://vroid.com/en/studio) | Free | Yes | Yes | A few hours: you build the character by hand |
+| Charakuru | Free, plus Tripo credits | Yes, VRM 1.0 | Yes | A coding agent, Blender and a Tripo account |
+| [Almighty](https://almighty.you/image-to-vrm) | $5 once, after you have seen it in 3D | Yes, VRM 0.x and 1.0 | Yes | Nothing: a browser, no account, 3 to 5 minutes |
+| Virmii | $7.99 pack: one model and its expressions | Yes | Only inside Virmii | Nothing |
+| Meshy or Tripo | Free plan or a subscription | No: FBX or GLB | No | A converter, for example [Meshy to VRM](https://almighty.you/meshy-to-vrm) or [Tripo to VRM](https://almighty.you/tripo-to-vrm) (free) |
+| An artist | About $300 to $10,000 | Yes | As agreed | Several weeks |
+
+An artist is the right choice when every detail has to match your design sheet, when clothes must come off, or when the character has four legs or wings.
+
+With Almighty you add a drawing, a portrait or a few words, see the finished character move, and pay $5 only if you keep it. One redo is free. There are makers for each use:
+
+- [Picture to VRM avatar](https://almighty.you/image-to-vrm)
+- [Picture to VRChat avatar](https://almighty.you/image-to-vrchat-avatar)
+- [Picture to MMD model (.pmx)](https://almighty.you/image-to-mmd-model)
+- [Picture to Garry's Mod player model](https://almighty.you/gmod-playermodel-maker)
+
+## Questions
+
+**Can I earn money with these avatars?** Yes. Streams, videos and games are all fine, paid work included, with Almighty named as the credit.
+
+**Were they made with AI?** Yes, all five.
+
+**Do they work on Quest?** Yes, the VRChat zip has a version of 9,800 triangles with one material.
+
+**Can I convert one to FBX or GLB?** Yes: [VRM to FBX](https://almighty.you/vrm-to-fbx) and [VRM to GLB](https://almighty.you/vrm-to-glb) are free and run in the browser. From the command line the other way round, there is our MIT program [fbx-to-vrm](https://github.com/founden-bot/fbx-to-vrm).
+
+**Something is wrong with a file?** Open an issue here or write to hello@almighty.you.
+
+More free characters: [VRM](https://almighty.you/free-vrm-models), [VRChat](https://almighty.you/free-vrchat-avatars), [MMD](https://almighty.you/free-mmd-models), [PNGTuber](https://almighty.you/free-pngtuber-models).
