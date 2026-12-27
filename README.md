@@ -110,6 +110,8 @@ With Almighty you add a drawing, a portrait or a few words, see the finished cha
 
 ほかの無料モデル: [VRM](https://almighty.you/ja/free-vrm-models)、[MMD](https://almighty.you/ja/free-mmd-models)
 
+動画用の平面の立ち絵もあります：[無料の動く立ち絵5体（YMM4・AviUtl用）](https://github.com/founden-bot/free-ugoku-tachie)
+
 ## Questions
 
 **Can I earn money with these avatars?** Yes. Streams, videos and games are all fine, paid work included, with Almighty named as the credit.
@@ -121,5 +123,7 @@ With Almighty you add a drawing, a portrait or a few words, see the finished cha
 **Can I convert one to FBX or GLB?** Yes: [VRM to FBX](https://almighty.you/vrm-to-fbx) and [VRM to GLB](https://almighty.you/vrm-to-glb) are free and run in the browser. From the command line the other way round, there is our MIT program [fbx-to-vrm](https://github.com/founden-bot/fbx-to-vrm).
 
 **Something is wrong with a file?** Open an issue here or write to hello@almighty.you.
+
+Flat characters that talk, for videos and OBS: [five free sprite sets](https://github.com/founden-bot/free-ugoku-tachie) with PSD layers and transparent PNGs.
 
 More free characters: [VRM](https://almighty.you/free-vrm-models), [VRChat](https://almighty.you/free-vrchat-avatars), [MMD](https://almighty.you/free-mmd-models), [PNGTuber](https://almighty.you/free-pngtuber-models).
