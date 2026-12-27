@@ -4,17 +4,19 @@
 
 Five original anime characters to download and use in VTuber streams, videos, VRChat, MikuMikuDance and games, paid work included. No account and no payment. Write **Almighty** as the credit.
 
+**[Look at them in 3D](https://founden-bot.github.io/free-vrm-avatars/)** before you download: turn them around and change their faces.
+
 They were made with AI on [almighty.you](https://almighty.you/image-to-vrm), each from one picture or a few sentences. What went in is shown [below](#what-went-in-and-what-came-out), so you can judge the result yourself.
 
 ## Download
 
 | | Character | VRM | MMD (.pmx) | VRChat (PC and Quest) | Triangles | Joints | Height |
 |---|---|---|---|---|---|---|---|
-| <img src="images/singer.jpg" width="110" alt="Singer with apricot twin tails in a cream and green stage dress"> | **Singer** | [singer.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/singer.vrm) (7.9 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/singer-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/singer-vrchat.zip) | 58,972 | 87 | 1.55 m |
-| <img src="images/mage.jpg" width="110" alt="Man with silver hair and round glasses in a long dark blue robe"> | **Silver mage** | [mage.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/mage.vrm) (11 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/mage-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/mage-vrchat.zip) | 59,030 | 129 | 1.81 m |
-| <img src="images/fox.jpg" width="110" alt="Fox-eared woman with short copper hair in a teal hooded jacket"> | **Fox-eared adventurer** | [fox.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/fox.vrm) (11 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/fox-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/fox-vrchat.zip) | 59,118 | 86 | 1.60 m |
-| <img src="images/sheepgirl.jpg" width="110" alt="Girl with fluffy cream hair and curled horns in a red and white kimono top and crimson skirt"> | **New Year sheep girl** | [sheepgirl.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/sheepgirl.vrm) (7.7 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/sheepgirl-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/sheepgirl-vrchat.zip) | 55,386 | 85 | 1.50 m |
-| <img src="images/sheepboy.jpg" width="110" alt="Boy with black curls and dark horns in a black haori with gold plum blossoms"> | **New Year sheep boy** | [sheepboy.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/sheepboy.vrm) (7.7 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/sheepboy-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/sheepboy-vrchat.zip) | 57,276 | 81 | 1.71 m |
+| <img src="images/singer.jpg" width="90" alt="Singer with apricot twin tails in a cream and green stage dress"> | **Singer** | [singer.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/singer.vrm) (7.9 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/singer-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/singer-vrchat.zip) | 58,972 | 87 | 1.55 m |
+| <img src="images/mage.jpg" width="90" alt="Man with silver hair and round glasses in a long dark blue robe"> | **Silver mage** | [mage.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/mage.vrm) (11 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/mage-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/mage-vrchat.zip) | 59,030 | 129 | 1.81 m |
+| <img src="images/fox.jpg" width="90" alt="Fox-eared woman with short copper hair in a teal hooded jacket"> | **Fox-eared adventurer** | [fox.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/fox.vrm) (11 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/fox-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/fox-vrchat.zip) | 59,118 | 86 | 1.60 m |
+| <img src="images/sheepgirl.jpg" width="90" alt="Girl with fluffy cream hair and curled horns in a red and white kimono top and crimson skirt"> | **New Year sheep girl** | [sheepgirl.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/sheepgirl.vrm) (7.7 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/sheepgirl-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/sheepgirl-vrchat.zip) | 55,386 | 85 | 1.50 m |
+| <img src="images/sheepboy.jpg" width="90" alt="Boy with black curls and dark horns in a black haori with gold plum blossoms"> | **New Year sheep boy** | [sheepboy.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/sheepboy.vrm) (7.7 MB) | [zip](https://github.com/founden-bot/free-vrm-avatars/raw/main/mmd/sheepboy-mmd.zip) | [zip](https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/sheepboy-vrchat.zip) | 57,276 | 81 | 1.71 m |
 
 The two sheep are dressed for 2027, the Year of the Sheep.
 
@@ -68,9 +70,9 @@ vrm.update(clock.getDelta()); // moves the hair and clothes too
 
 | Character | Went in | Came out |
 |---|---|---|
-| Singer | <img src="images/singer-input.jpg" width="220" alt="Anime illustration of the singer, shown to the waist"> | <img src="images/singer.jpg" width="260" alt="The finished 3D singer"> |
-| Silver mage | <img src="images/mage-input.jpg" width="220" alt="Pencil portrait of the mage, shown to the chest"> | <img src="images/mage.jpg" width="260" alt="The finished 3D mage"> |
-| Fox-eared adventurer | "A cheerful young adult woman adventurer in a clean modern anime game style: short copper-orange hair, soft fox ears, teal hooded jacket with rolled sleeves, white top, cream cargo shorts, dark leggings, brown lace-up boots." | <img src="images/fox.jpg" width="260" alt="The finished 3D adventurer"> |
+| Singer | <img src="images/singer-input.jpg" width="220" alt="Anime illustration of the singer, shown to the waist"> | <img src="images/singer.jpg" width="200" alt="The finished 3D singer"> |
+| Silver mage | <img src="images/mage-input.jpg" width="220" alt="Pencil portrait of the mage, shown to the chest"> | <img src="images/mage.jpg" width="200" alt="The finished 3D mage"> |
+| Fox-eared adventurer | "A cheerful young adult woman adventurer in a clean modern anime game style: short copper-orange hair, soft fox ears, teal hooded jacket with rolled sleeves, white top, cream cargo shorts, dark leggings, brown lace-up boots." | <img src="images/fox.jpg" width="200" alt="The finished 3D adventurer"> |
 
 A picture that stops at the waist is enough: the character is first drawn head to toe, from the front, the side and the back, and the 3D model is built from those drawings.
 
