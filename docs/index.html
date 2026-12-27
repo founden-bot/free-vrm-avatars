@@ -82,7 +82,7 @@ async function show(id) {
     const h = new THREE.Box3().setFromObject(vrm.scene).max.y;
     controls.target.set(0, h * 0.5, 0);
     camera.position.set(0.5, h * 0.6, h * 2.35);
-    say.textContent = "";
+    say.textContent = ""; stage.dataset.shown = id;
   } catch (error) { if (mine === turn) say.textContent = "This character did not load. The download below still works."; }
 }
 /** VRM 0.x arms turn the other way round than VRM 1.0 arms. */
