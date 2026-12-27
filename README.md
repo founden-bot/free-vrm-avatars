@@ -4,6 +4,8 @@
 
 Five original anime characters to download and use in VTuber streams, videos, VRChat, MikuMikuDance and games, paid work included. No account and no payment. Write **Almighty** as the credit.
 
+[日本語](#日本語)
+
 **[Look at them in 3D](https://founden-bot.github.io/free-vrm-avatars/)** before you download: turn them around and change their faces.
 
 They were made with AI on [almighty.you](https://almighty.you/image-to-vrm), each from one picture or a few sentences. What went in is shown [below](#what-went-in-and-what-came-out), so you can judge the result yourself.
@@ -99,6 +101,14 @@ With Almighty you add a drawing, a portrait or a few words, see the finished cha
 - [Picture to VRChat avatar](https://almighty.you/image-to-vrchat-avatar)
 - [Picture to MMD model (.pmx)](https://almighty.you/image-to-mmd-model)
 - [Picture to Garry's Mod player model](https://almighty.you/gmod-playermodel-maker)
+
+## 日本語
+
+無料で使えるオリジナルキャラクター5体です。VRM、MMD（.pmx）、VRChat用のファイルがあり、登録なしでダウンロードできます。動画、配信、ゲームに使えて、商用利用、改変、再配布もできます。クレジットに「Almighty」と書いてください。性的な表現、暴力的な表現には使わないでください。5体ともAIを使って制作しました。
+
+自分のキャラクターの絵が1枚あれば、[VRMアバター](https://almighty.you/ja/image-to-vrm)や[MMDモデル（.pmx）](https://almighty.you/ja/image-to-mmd-model)にできます。3Dの完成形を見てから、気に入った場合だけ800円です。登録は不要で、作り直しは1回無料です。
+
+ほかの無料モデル: [VRM](https://almighty.you/ja/free-vrm-models)、[MMD](https://almighty.you/ja/free-mmd-models)
 
 ## Questions
 
