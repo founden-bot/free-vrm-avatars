@@ -1,0 +1,10 @@
+# 無料オリジナル VRM・MMD・VRChat アバター5体パック（日本語ガイド）
+
+まばたき・口パク（あいうえお）・65本ボーン付きのオリジナル3Dアニメキャラクター5体（VRM / MMD PMX / VRChat パッケージ）を無料配布しています。
+
+## 関連日本語ページ（登録不要・無料ツール）
+- [無料 VRM モデル配布ページ](https://almighty.you/ja/free-vrm-models)
+- [無料 MMD モデル・モーション配布](https://almighty.you/ja/free-mmd-models)
+- [VRChat VCC / ALCOM 無料アバターチェッカー（VPM・日本語UI）](https://almighty.you/ja/vcc)
+- [イラスト1枚から自分のVRMを作成（無料3Dプレビュー後に¥800）](https://almighty.you/ja/image-to-vrm)
+- [Unlimited パス・クレジット料金（¥160〜・買い切り）](https://almighty.you/ja/unlimited)
