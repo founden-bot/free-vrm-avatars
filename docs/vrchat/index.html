@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rigged VRChat Avatar from an Image with AI (PC and Quest): 6 Tools Compared</title>
+<meta name="description" content="How to turn one drawing or photo into a rigged VRChat avatar for PC and Quest with 15 visemes, blinking, PhysBones sway and Unity setup. Honest comparison of Almighty, Meshy AI, VRoid Studio, Generato and commissions, plus 5 free sample VRChat packages.">
+<link rel="canonical" href="https://founden-bot.github.io/free-vrm-avatars/vrchat/">
+<style>:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1b1d22;background:#fff}
+main{max-width:920px;margin:0 auto;padding:28px 20px 56px}
+h1{font-size:1.7rem;line-height:1.2;margin:0 0 .5rem}
+h2{font-size:1.15rem;margin:2rem 0 .4rem}
+p{margin:.4rem 0 1rem;max-width:68ch}
+a{color:#0b57d0}
+#stage{position:relative;height:min(68vh,600px);border:1px solid #dcdfe5;border-radius:12px;overflow:hidden;background:#f5f6f8}
+#stage canvas{display:block;width:100%;height:100%;touch-action:pan-y}
+#say{position:absolute;inset:auto 0 14px;text-align:center;color:#555b66;font-size:.9rem;pointer-events:none}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+button{font:inherit;padding:8px 14px;border:1px solid #c6cad2;border-radius:8px;background:#fff;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:#1b1d22;color:#fff;border-color:#1b1d22}
+button:focus-visible,a:focus-visible{outline:3px solid #7aa7ff;outline-offset:2px}
+table{border-collapse:collapse;width:100%}
+.wide{overflow-x:auto}
+th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid #dcdfe5;vertical-align:top;white-space:nowrap}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/","@pixiv/three-vrm":"https://cdn.jsdelivr.net/npm/@pixiv/three-vrm@3.7.0/lib/three-vrm.module.js"}}</script>
+</head>
+<body>
+<main>
+<h1>Turn an image into a rigged VRChat avatar (PC and Quest)</h1>
+<p>Most AI 3D generators stop at a raw mesh or a generic FBX without VRChat visemes, Quest optimization, or PhysBones. Getting that file into VRChat still takes hours in Blender and Unity. Below is an honest comparison of six ways to go from one picture to an upload-ready VRChat avatar, followed by five free PC and Quest sample packages you can test in Unity before paying anything.</p>
+<h2>6 ways to make a VRChat avatar from an image</h2>
+<div class="wide"><table>
+<tr><th>Tool or method</th><th>Cost per avatar</th><th>15 VRChat visemes + blink</th><th>Quest Good-rank copy</th><th>Unity setup</th></tr>
+<tr><td><a href="https://almighty.you/image-to-vrchat-avatar">Almighty</a></td><td>$5 once, pay only if kept</td><td>Yes (vrc.v_sil to vrc.v_ou)</td><td>Yes (9,800 tris, 1 material)</td><td>1-click Unity menu script + PhysBones</td></tr>
+<tr><td><a href="https://vroid.com/en/studio">VRoid Studio</a></td><td>Free</td><td>Yes (via VRM converter)</td><td>Manual decimation</td><td>Needs VRM-to-VRChat converter</td></tr>
+<tr><td>Meshy AI, Tripo</td><td>Free tier or subscription</td><td>No (raw mesh/rig only)</td><td>No</td><td>Manual rig, visemes, PhysBones in Blender/Unity</td></tr>
+<tr><td>Generato, Avatar SDK</td><td>Subscription or per-avatar</td><td>Partial or human-photo focus</td><td>Varies</td><td>Manual SDK setup</td></tr>
+<tr><td>BOOTH premade avatar</td><td>$20 to $60</td><td>Yes</td><td>Usually separate</td><td>Ready Unity package (not your own drawing)</td></tr>
+<tr><td>Custom commission</td><td>$150 to $2,000+</td><td>Yes</td><td>By agreement</td><td>Ready to upload, takes weeks</td></tr>
+</table></div>
+<p>Disclosure: we make Almighty, so weigh that row with that in mind. Details for other tools were checked on their sites in late December 2026 and can change.</p>
+<h2>What Almighty outputs (and what stays yours)</h2>
+<ul>
+<li><b>Two avatars in one .zip:</b> a PC avatar (around 60,000 triangles, full humanoid skeleton with fingers, all 15 VRChat visemes, blink, expression blendshapes, and PhysBones on hanging hair and clothes) plus a Quest/Android/iPhone avatar (9,800 triangles, single mesh, single material, Good performance rank).</li>
+<li><b>One-click Unity setup:</b> drop the folder into a VRChat Creator Companion avatar project and click <code>Tools &gt; Almighty &gt; Set up</code>. The script configures humanoid bone mapping, lip sync visemes, eye blink, view position and PhysBones, with manual step-by-step instructions in the README as fallback.</li>
+<li><b>What you still do yourself:</b> VRChat only accepts uploads from Unity with the official VRChat SDK on an account with New User trust rank or higher. No web tool can bypass Unity upload directly.</li>
+<li><b>Already have a VRM or MMD (.pmx) file?</b> Convert it into the same PC + Quest VRChat Unity package locally in the browser for free using <a href="https://almighty.you/vrm-to-vrchat">VRM to VRChat</a> or <a href="https://almighty.you/pmx-to-vrchat">PMX to VRChat</a>.</li>
+</ul>
+<h2>Test 5 free VRChat avatar packages first</h2>
+<p>Every sample below was generated from one image or prompt on <a href="https://almighty.you/image-to-vrchat-avatar">Almighty</a>. Inspect them in 3D, download any VRChat zip, and run the Unity setup script on your own VRChat account before making your own character. Commercial use allowed with credit to Almighty; not for sexual or violent content.</p>
+<div class="row" id="who"></div>
+<div id="stage"><div id="say" role="status">Loading</div></div>
+<div class="row" id="face"></div>
+<p id="files"></p>
+<h2>When not to use AI for a VRChat avatar</h2>
+<p>Hire a 3D artist or buy a modular BOOTH base if you need clothing toggles, swappable outfits, intricate armor, or exact pixel-level faithfulness to a complex turnaround sheet. AI-generated avatars bake clothing and body into one mesh surface.</p>
+<p>More free sample packages: <a href="https://almighty.you/free-vrchat-avatars">Free VRChat Avatars</a>. Questions or broken files: open an issue on <a href="https://github.com/founden-bot/free-vrm-avatars/issues">GitHub</a> or email hello@almighty.you. <a href="../">All 5 free avatars</a> ・ <a href="../vseeface/">VSeeFace VRM 0.x guide</a> ・ <a href="../tw/" lang="zh-Hant">繁體中文</a> ・ <a href="../ko/" lang="ko">한국어</a></p>
+</main>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { VRMLoaderPlugin, VRMUtils } from "@pixiv/three-vrm";
+
+const RAW = "https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/";
+const REL = "https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/";
+const PEOPLE = [["singer","Singer"],["mage","Silver mage"],["fox","Fox-eared adventurer"],["sheepgirl","New Year sheep girl"],["sheepboy","New Year sheep boy"]];
+const FACES = [["neutral","Neutral"],["happy","Happy"],["angry","Angry"],["sad","Sad"],["relaxed","Relaxed"]];
+
+const stage = document.getElementById("stage"), say = document.getElementById("say");
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+stage.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(28, 1, 0.1, 50);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enablePan = false; controls.enableZoom = false;
+const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(1, 2, 3);
+scene.add(sun, new THREE.AmbientLight(0xffffff, 1.6));
+
+const loader = new GLTFLoader();
+loader.register((parser) => new VRMLoaderPlugin(parser));
+let vrm = null, turn = 0, face = "neutral";
+
+async function show(id) {
+  const mine = ++turn;
+  for (const b of document.querySelectorAll("#who button")) b.setAttribute("aria-pressed", b.dataset.id === id);
+  document.getElementById("files").innerHTML = `Download: <a href="${REL}${id}-vrchat.zip"><b>VRChat package (PC + Quest + Unity script)</b></a>, <a href="${RAW}avatars/${id}.vrm" download>VRM</a>, <a href="${RAW}mmd/${id}-mmd.zip">MMD (.pmx)</a>`;
+  say.textContent = "Loading";
+  try {
+    const gltf = await loader.loadAsync(`${RAW}avatars/${id}.vrm`, (e) => { if (mine === turn && e.total) say.textContent = `Loading ${Math.round(100 * e.loaded / e.total)}%`; });
+    const next = gltf.userData.vrm;
+    if (mine !== turn) { VRMUtils.deepDispose(next.scene); return; }
+    if (vrm) { scene.remove(vrm.scene); VRMUtils.deepDispose(vrm.scene); }
+    vrm = next; VRMUtils.rotateVRM0(vrm);
+    vrm.scene.traverse((o) => { o.frustumCulled = false; });
+    const bone = (n) => vrm.humanoid.getNormalizedBoneNode(n);
+    bone("leftUpperArm").rotation.z = -1.15 * side(); bone("rightUpperArm").rotation.z = 1.15 * side();
+    scene.add(vrm.scene);
+    const h = new THREE.Box3().setFromObject(vrm.scene).max.y;
+    controls.target.set(0, h * 0.5, 0);
+    camera.position.set(0.5, h * 0.6, h * 2.35);
+    say.textContent = ""; stage.dataset.shown = id;
+  } catch (error) { if (mine === turn) say.textContent = "Preview could not load. All download links below still work."; }
+}
+const side = () => (vrm.meta.metaVersion === "0" ? -1 : 1);
+
+const button = (box, id, text, press) => { const b = document.createElement("button"); b.type = "button"; b.dataset.id = id; b.textContent = text; b.setAttribute("aria-pressed", "false"); b.onclick = press; document.getElementById(box).append(b); return b; };
+for (const [id, name] of PEOPLE) button("who", id, name, () => show(id));
+for (const [id, name] of FACES) button("face", id, name, () => { face = id; for (const b of document.querySelectorAll("#face button")) b.setAttribute("aria-pressed", b.dataset.id === id); });
+document.querySelector("#face button").setAttribute("aria-pressed", "true");
+
+const size = () => { const { clientWidth: w, clientHeight: h } = stage; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); };
+new ResizeObserver(size).observe(stage); size();
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let last = performance.now();
+renderer.setAnimationLoop((now) => {
+  const dt = Math.min((now - last) / 1000, 0.1); last = now;
+  if (vrm) {
+    const t = now / 1000, m = vrm.expressionManager;
+    if (!still) {
+      vrm.humanoid.getNormalizedBoneNode("spine").rotation.y = Math.sin(t * 0.8) * 0.06;
+      vrm.humanoid.getNormalizedBoneNode("head").rotation.y = Math.sin(t * 0.55) * 0.14;
+      m.setValue("blink", t % 4 < 0.14 ? 1 : 0);
+    }
+    for (const [id] of FACES) if (id !== "neutral") m.setValue(id, id === face ? 1 : 0);
+    vrm.update(dt);
+  }
+  controls.update();
+  renderer.render(scene, camera);
+});
+show("singer");
+</script>
+</body>
+</html>
