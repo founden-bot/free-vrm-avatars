@@ -40,6 +40,7 @@ The same terms are written into every .vrm file. The full text is in [LICENSE.md
 ## How to open one
 
 - **Stream with a webcam:** start VSeeFace, press *Add avatar* and choose the .vrm. In OBS, add VSeeFace as a game capture with transparency on. Warudo, VMagicMirror and 3tene load the same file.
+- **SillyTavern:** install the VRM extension and copy the .vrm into `data/default-user/assets/vrm/model`. These [34 free animations](https://github.com/founden-bot/sillytavern-vrm-animations) give the character a movement for each feeling in a reply.
 - **Look at one first:** drop it into this [VRM viewer](https://almighty.you/vrm-viewer). It runs in the browser and uploads nothing.
 - **Blender:** install the VRM add-on, then File, Import, VRM.
 - **Unity:** add the UniVRM package and drag the file in.
