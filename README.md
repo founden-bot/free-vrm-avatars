@@ -4,7 +4,7 @@
 
 Five original anime characters to download and use in VTuber streams, videos, VRChat, MikuMikuDance and games, paid work included. No account and no payment. Write **Almighty** as the credit.
 
-[日本語](#日本語) ・ [繁體中文](https://founden-bot.github.io/free-vrm-avatars/tw/) ・ [한국어](https://founden-bot.github.io/free-vrm-avatars/ko/) ・ [VSeeFace guide](https://founden-bot.github.io/free-vrm-avatars/vseeface/) ・ [VRChat guide](https://founden-bot.github.io/free-vrm-avatars/vrchat/)
+[日本語（比較ガイド＋無料5体）](https://founden-bot.github.io/free-vrm-avatars/ja/) ・ [繁體中文](https://founden-bot.github.io/free-vrm-avatars/tw/) ・ [한국어](https://founden-bot.github.io/free-vrm-avatars/ko/) ・ [VSeeFace guide](https://founden-bot.github.io/free-vrm-avatars/vseeface/) ・ [VRChat guide](https://founden-bot.github.io/free-vrm-avatars/vrchat/)
 
 **[Look at them in 3D](https://founden-bot.github.io/free-vrm-avatars/)** before you download: turn them around and change their faces.
 
