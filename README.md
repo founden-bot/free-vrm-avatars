@@ -134,3 +134,7 @@ More free characters: [VRM](https://almighty.you/free-vrm-models), [VRChat](http
 Download the concert stage GLB and two companion 3D printing files. The props are CC0. The characters retain their own licenses.
 
 [日本語](https://founden-bot.github.io/free-vrm-avatars/ja/moonrise/) · [繁體中文](https://founden-bot.github.io/free-vrm-avatars/tw/moonrise/)
+
+## App Compatibility Matrix (VSeeFace, Warudo, VNyan, VMagicMirror, Animaze, cluster, VirtualCast, VRChat)
+
+See the live interactive compatibility table at [https://founden-bot.github.io/free-vrm-avatars/apps.html](https://founden-bot.github.io/free-vrm-avatars/apps.html) or open your app's tested starter pack directly: [VSeeFace](https://almighty.you/vseeface-avatars), [Warudo](https://almighty.you/warudo-avatars), [VNyan](https://almighty.you/vnyan-avatars), [VMagicMirror](https://almighty.you/vmagicmirror-avatars), [Animaze](https://almighty.you/animaze-avatars), [cluster](https://almighty.you/cluster-avatars), [VirtualCast](https://almighty.you/virtualcast-avatars), [VRChat](https://almighty.you/free-vrchat-avatars).
