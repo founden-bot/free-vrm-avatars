@@ -22,3 +22,8 @@
 ## 本機檢查 VRM 版本
 
 [用 Python 3 一次檢查資料夾裡的 VRM 0.x、VRM 1.0 和普通 GLB](tools/vrm-check/) ・免安裝套件，附六組實測結果。
+
+## GLB 壓縮（Draco・WebP）與 VRM 最佳化指南
+- [Unity・Godot・WebGL GLB 壓縮與 VRM 1.0/0.x 轉檔指南（Markdown）](docs/glb-vrm-optimization-zh-tw.md)
+- [網頁版實測數據與新台幣方案總覽（GitHub Pages）](https://founden-bot.github.io/free-vrm-avatars/tw/glb-vrm-guide.html)
+- [Almighty 繁體中文方案・Studio 點數包・每月 2 個角色方案](https://almighty.you/zh-tw/unlimited)
