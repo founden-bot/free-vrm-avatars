@@ -24,7 +24,7 @@ The two sheep are dressed for 2027, the Year of the Sheep.
 
 - **The .vrm** is VRM 0.x, the version most VTuber apps load. It has a full humanoid skeleton with every finger, blinking, the five mouth shapes A I U E O, four moods, and spring bones, so hair and loose clothes sway.
 - **The MMD zip** holds a PMX 2.0 model with standard Japanese bone names, leg and toe IK, finger bones and morphs for the eyes and mouth, so it dances to the .vmd motions you already have.
-- **The VRChat zip** holds an FBX for PC, a second one of 9,800 triangles for Quest and phones, 15 visemes, and a text file with every upload step.
+- **The VRChat zip** holds an FBX for PC, a second one with 9,771 to 9,776 triangles for Quest and phones, 15 visemes, and a text file with every upload step.
 
 [`avatars.json`](avatars.json) lists all of them with their links, sizes and licence, for programs.
 
@@ -119,7 +119,7 @@ With Almighty you add a drawing, a portrait or a few words, see the finished cha
 
 **Were they made with AI?** Yes, all five.
 
-**Do they work on Quest?** Yes, the VRChat zip has a version of 9,800 triangles with one material.
+**Do they work on Quest?** Yes, each VRChat ZIP includes a Quest FBX with fewer than 9,800 triangles and one material. Open `READ ME FIRST.txt` for the manual Unity setup. Add hair or clothing movement in Unity if you need it.
 
 **Can I convert one to FBX or GLB?** Yes: [VRM to FBX](https://almighty.you/vrm-to-fbx) and [VRM to GLB](https://almighty.you/vrm-to-glb) are free and run in the browser. From the command line the other way round, there is our MIT program [fbx-to-vrm](https://github.com/founden-bot/fbx-to-vrm).
 
