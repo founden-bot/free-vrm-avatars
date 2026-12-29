@@ -17,4 +17,4 @@
 
 ## 本機檢查 VRM 版本
 
-[用 Python 3 辨識 VRM 0.x、VRM 1.0 和普通 GLB](tools/vrm-check/) ・免安裝套件，附六組實測結果。
+[用 Python 3 一次檢查資料夾裡的 VRM 0.x、VRM 1.0 和普通 GLB](tools/vrm-check/) ・免安裝套件，附六組實測結果。

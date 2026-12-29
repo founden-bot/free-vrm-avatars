@@ -1,5 +1,7 @@
 # 角色載不進去？用 Python 檢查 VRM 0.x、1.0 和普通 GLB
 
+[日本語](./README.ja.md)
+
 把舞台模型拖進只收 VRM 的軟體，可能只會看到「開啟失敗」。這份練習先讀檔案裡的標記，再決定該換檔、換版本，還是重新下載。全程在自己的電腦執行。
 
 ## 準備兩個檔案
@@ -13,6 +15,16 @@
 ```sh
 python3 check_vrm.py singer.vrm moonrise.glb
 ```
+
+## 一次檢查一個資料夾
+
+在程式旁建立一個 models 資料夾，放入要檢查的模型。執行下列指令就能看到每個檔案的結果，以及各類檔案的總數。
+
+```sh
+python3 check_vrm.py --summary models
+```
+
+程式只讀取這一層的 .vrm 和 .glb，略過子資料夾與符號連結，也不會改動模型。Windows 若已安裝 Python 啟動程式，可把開頭的 python3 換成 py。
 
 ## 實測輸出
 
@@ -34,6 +46,8 @@ gauge.stl 不是以 JSON 區塊開頭的 GLB 2
 - 顯示 VRM 0.x 或 VRM 1.0 時，先看目標軟體支援哪個版本。確實需要換版本時，可以用 [VRM 版本轉換工具](https://almighty.you/zh-tw/vrm-version-converter?utm_source=github&utm_medium=workshop&utm_campaign=vrm_check_tw) 另存副本。匯入後分別試眨眼、張嘴、轉頭，看看表情和頭髮的反應。
 - 沒有 VRM 標記時，請確認拿到的是場景、配件，還是角色本體。普通 GLB 即使有骨架，也不一定有 VRM 所需的人形骨骼對應資料。
 - 檔頭不完整或長度有誤時，請先比對下載前後的檔案大小。拿到網頁或壓縮檔時，請先找到真正的模型檔。
+
+用這支程式檢查檔案不收費，也不限數量。需要在 Almighty 匯出的模型超過免費額度時，可比較 [一次付費的期間通行證與自動續訂的月付方案](https://almighty.you/zh-tw/unlimited?utm_source=github&utm_medium=workshop&utm_campaign=vrm_check_tw)。角色製作和 Studio 點數另計。
 
 這個小工具只辨識容器與版本標記，無法保證骨骼、材質或使用授權正確。16 MiB 是此範例為 JSON 設的讀取上限，不限制整個模型的大小。
 

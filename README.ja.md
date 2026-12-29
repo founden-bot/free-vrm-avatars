@@ -14,3 +14,7 @@
 [ライブステージGLBとフィギュア用STLを無料でダウンロード](https://founden-bot.github.io/free-vrm-avatars/ja/moonrise/)
 
 自分のキャラクターをステージで撮影するためのGLBと、机に飾るための台座・肉厚ゲージのSTLです。アバターは含みません。
+
+## 配信アプリで開けないファイルを調べる
+
+[Python 3 でフォルダー内の VRM 0.x、1.0 と通常の GLB を見分ける](tools/vrm-check/README.ja.md)。追加パッケージは不要です。6 ファイルの実測例を掲載しています。
