@@ -1,13 +1,17 @@
 # 無料オリジナル VRM・MMD・VRChat アバター5体パック（日本語ガイド）
 
-まばたき・口パク（あいうえお）・65本ボーン付きのオリジナル3Dアニメキャラクター5体（VRM / MMD PMX / VRChat パッケージ）を無料配布しています。
+まばたき・口パク（あいうえお）に対応したオリジナル3Dアニメキャラクター5体（VRM / MMD PMX / VRChat パッケージ）を無料配布しています。
 
-## 関連日本語ページ（登録不要・無料ツール）
-- [無料 VRM モデル配布ページ](https://almighty.you/ja/free-vrm-models)
-- [無料 MMD モデル・モーション配布](https://almighty.you/ja/free-mmd-models)
-- [VRChat VCC / ALCOM 無料アバターチェッカー（VPM・日本語UI）](https://almighty.you/ja/vcc)
-- [イラスト1枚から自分のVRMを作成（無料3Dプレビュー後に¥800）](https://almighty.you/ja/image-to-vrm)
-- [Unlimitedの期間パス・月額プランとStudioのクレジット](https://almighty.you/ja/unlimited)
+[5体のVRM 0.x・MMD・VRChatファイルを選んでダウンロード](https://founden-bot.github.io/free-vrm-avatars/ja/#characters)
+
+配信やゲームなど、商用利用も可能です。キャラクターには「Almighty」とクレジットを入れてください。性的・暴力的な用途は認めていません。[利用条件](LICENSE.md)
+
+## 無料素材と制作ツール
+- [無料 VRM モデル配布ページ](https://almighty.you/ja/free-vrm-models?utm_source=github&utm_medium=readme&utm_campaign=avatar_pack_ja)
+- [無料 MMD モデル・モーション配布](https://almighty.you/ja/free-mmd-models?utm_source=github&utm_medium=readme&utm_campaign=avatar_pack_ja)
+- [VRChat VCC / ALCOM 無料アバターチェッカー（VPM・日本語UI）](https://almighty.you/ja/vcc?utm_source=github&utm_medium=readme&utm_campaign=avatar_pack_ja)
+- [イラスト1枚から自分のVRMを作成（無料3Dプレビュー後に¥800）](https://almighty.you/ja/image-to-vrm?utm_source=github&utm_medium=readme&utm_campaign=avatar_pack_ja)
+- [Unlimitedの期間パス・月額プランとStudioのクレジット](https://almighty.you/ja/unlimited?utm_source=github&utm_medium=readme&utm_campaign=avatar_pack_ja)
 
 ## Moonrise · CC0
 

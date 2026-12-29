@@ -26,7 +26,19 @@ button[aria-pressed=true]{background:#1b1d22;color:#fff;border-color:#1b1d22}
 button:focus-visible,a:focus-visible{outline:3px solid #7aa7ff;outline-offset:2px}
 table{border-collapse:collapse;width:100%}
 .wide{overflow-x:auto}
-th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid #dcdfe5;vertical-align:top}td:first-child{white-space:nowrap}</style>
+th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid #dcdfe5;vertical-align:top}td:first-child{white-space:nowrap}
+[hidden]{display:none!important}
+#files>div{border:1px solid #dcdfe5;border-radius:12px;padding:12px 14px;margin:12px 0}
+#files strong{display:block}
+.formats{display:flex;align-items:center;gap:4px 16px;flex-wrap:wrap}
+.formats a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px}
+#stage.failed{height:auto}
+#stage.failed #say{position:static;padding:16px}
+#preview button{min-height:44px}
+#preview button:disabled{opacity:.55;cursor:default}
+main a{color:inherit;text-underline-offset:3px}
+main :focus-visible{outline:3px solid currentColor;outline-offset:3px}
+</style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/","@pixiv/three-vrm":"https://cdn.jsdelivr.net/npm/@pixiv/three-vrm@3.7.0/lib/three-vrm.module.js"}}</script>
 </head>
 <body>
@@ -53,10 +65,18 @@ th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid #dcdfe5;ver
 </ul>
 <h2>무료 캐릭터 5종 (바로 확인하고 다운로드)</h2>
 <p>먼저 마우스나 손가락으로 돌려보고 표정을 바꿔 본 뒤 내려받으세요. 방송, 영상, 게임, 상업적 용도 모두 사용할 수 있으며 출처로 Almighty만 표기하면 됩니다. 성적 또는 폭력적 콘텐츠에는 사용할 수 없습니다. 다섯 캐릭터 모두 AI로 제작되었습니다.</p>
+<div id="preview" hidden>
 <div class="row" id="who"></div>
-<div id="stage"><div id="say" role="status">불러오는 중</div></div>
-<div class="row" id="face"></div>
-<p id="files"></p>
+<div id="stage" data-loading="불러오는 중" data-failure="미리보기를 불러오지 못했습니다. 아래 다운로드 링크는 정상 동작합니다."><div id="say" role="status"></div></div>
+<div class="row" id="face"><button type="button" aria-pressed="false" data-id="neutral">기본</button><button type="button" aria-pressed="false" data-id="happy">기쁨</button><button type="button" aria-pressed="false" data-id="angry">화남</button><button type="button" aria-pressed="false" data-id="sad">슬픔</button><button type="button" aria-pressed="false" data-id="relaxed">편안함</button></div>
+</div>
+<div id="files">
+<div data-id="singer" role="group" aria-labelledby="name-singer"><strong id="name-singer">가수</strong><div class="formats"><a href="https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/avatars/singer.vrm" download>VRM</a> <a href="https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/mmd/singer-mmd.zip">MMD (.pmx)</a> <a href="https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/singer-vrchat.zip">VRChat (PC + Quest)</a></div></div>
+<div data-id="mage" role="group" aria-labelledby="name-mage"><strong id="name-mage">은발 마법사</strong><div class="formats"><a href="https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/avatars/mage.vrm" download>VRM</a> <a href="https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/mmd/mage-mmd.zip">MMD (.pmx)</a> <a href="https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/mage-vrchat.zip">VRChat (PC + Quest)</a></div></div>
+<div data-id="fox" role="group" aria-labelledby="name-fox"><strong id="name-fox">여우귀 모험가</strong><div class="formats"><a href="https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/avatars/fox.vrm" download>VRM</a> <a href="https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/mmd/fox-mmd.zip">MMD (.pmx)</a> <a href="https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/fox-vrchat.zip">VRChat (PC + Quest)</a></div></div>
+<div data-id="sheepgirl" role="group" aria-labelledby="name-sheepgirl"><strong id="name-sheepgirl">양띠 소녀</strong><div class="formats"><a href="https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/avatars/sheepgirl.vrm" download>VRM</a> <a href="https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/mmd/sheepgirl-mmd.zip">MMD (.pmx)</a> <a href="https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/sheepgirl-vrchat.zip">VRChat (PC + Quest)</a></div></div>
+<div data-id="sheepboy" role="group" aria-labelledby="name-sheepboy"><strong id="name-sheepboy">양띠 소년</strong><div class="formats"><a href="https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/avatars/sheepboy.vrm" download>VRM</a> <a href="https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/mmd/sheepboy-mmd.zip">MMD (.pmx)</a> <a href="https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/sheepboy-vrchat.zip">VRChat (PC + Quest)</a></div></div>
+</div>
 <h2>다운로드한 파일 쓰는 법</h2>
 <ul>
 <li><b>VSeeFace 방송:</b> VSeeFace는 VRM 0.x만 읽습니다. Add avatar에서 <code>.vrm</code> 파일을 고른 뒤 OBS에서 창 캡처로 올리세요. 자세한 문제 해결은 <a href="https://almighty.you/ko/vseeface-avatars">VSeeFace 아바타 안내</a>에 있습니다.</li>
@@ -70,80 +90,6 @@ th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid #dcdfe5;ver
 <p><b>남의 캐릭터나 애니메이션 캐릭터를 올려도 되나요?</b> 본인이 만들었거나 사용 권한이 있는 그림만 사용하세요.</p>
 <p>파일에 문제가 있으면 <a href="https://github.com/founden-bot/free-vrm-avatars/issues">GitHub 이슈</a>나 hello@almighty.you로 알려 주세요. <a href="../" lang="en">English</a> ・ <a href="../tw/" lang="zh-Hant">繁體中文</a> ・ <a href="../vseeface/" lang="en">VSeeFace guide</a> ・ <a href="../vrchat/" lang="en">VRChat guide</a></p>
 </main>
-<script type="module">
-import * as THREE from "three";
-import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
-import { OrbitControls } from "three/addons/controls/OrbitControls.js";
-import { VRMLoaderPlugin, VRMUtils } from "@pixiv/three-vrm";
-
-const RAW = "https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/";
-const REL = "https://github.com/founden-bot/free-vrm-avatars/releases/download/v1.0/";
-const PEOPLE = [["singer","가수"],["mage","은발 마법사"],["fox","여우귀 모험가"],["sheepgirl","양띠 소녀"],["sheepboy","양띠 소년"]];
-const FACES = [["neutral","기본"],["happy","기쁨"],["angry","화남"],["sad","슬픔"],["relaxed","편안함"]];
-
-const stage = document.getElementById("stage"), say = document.getElementById("say");
-const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-stage.prepend(renderer.domElement);
-const scene = new THREE.Scene();
-const camera = new THREE.PerspectiveCamera(28, 1, 0.1, 50);
-const controls = new OrbitControls(camera, renderer.domElement);
-controls.enablePan = false; controls.enableZoom = false;
-const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(1, 2, 3);
-scene.add(sun, new THREE.AmbientLight(0xffffff, 1.6));
-
-const loader = new GLTFLoader();
-loader.register((parser) => new VRMLoaderPlugin(parser));
-let vrm = null, turn = 0, face = "neutral";
-
-async function show(id) {
-  const mine = ++turn;
-  for (const b of document.querySelectorAll("#who button")) b.setAttribute("aria-pressed", b.dataset.id === id);
-  document.getElementById("files").innerHTML = `다운로드: <a href="${RAW}avatars/${id}.vrm" download>VRM</a>, <a href="${RAW}mmd/${id}-mmd.zip">MMD (.pmx)</a>, <a href="${REL}${id}-vrchat.zip">VRChat (PC + Quest)</a>`;
-  say.textContent = "불러오는 중";
-  try {
-    const gltf = await loader.loadAsync(`${RAW}avatars/${id}.vrm`, (e) => { if (mine === turn && e.total) say.textContent = `불러오는 중 ${Math.round(100 * e.loaded / e.total)}%`; });
-    const next = gltf.userData.vrm;
-    if (mine !== turn) { VRMUtils.deepDispose(next.scene); return; }
-    if (vrm) { scene.remove(vrm.scene); VRMUtils.deepDispose(vrm.scene); }
-    vrm = next; VRMUtils.rotateVRM0(vrm);
-    vrm.scene.traverse((o) => { o.frustumCulled = false; });
-    const bone = (n) => vrm.humanoid.getNormalizedBoneNode(n);
-    bone("leftUpperArm").rotation.z = -1.15 * side(); bone("rightUpperArm").rotation.z = 1.15 * side();
-    scene.add(vrm.scene);
-    const h = new THREE.Box3().setFromObject(vrm.scene).max.y;
-    controls.target.set(0, h * 0.5, 0);
-    camera.position.set(0.5, h * 0.6, h * 2.35);
-    say.textContent = ""; stage.dataset.shown = id;
-  } catch (error) { if (mine === turn) say.textContent = "미리보기를 불러오지 못했습니다. 아래 다운로드 링크는 정상 동작합니다."; }
-}
-const side = () => (vrm.meta.metaVersion === "0" ? -1 : 1);
-
-const button = (box, id, text, press) => { const b = document.createElement("button"); b.type = "button"; b.dataset.id = id; b.textContent = text; b.setAttribute("aria-pressed", "false"); b.onclick = press; document.getElementById(box).append(b); return b; };
-for (const [id, name] of PEOPLE) button("who", id, name, () => show(id));
-for (const [id, name] of FACES) button("face", id, name, () => { face = id; for (const b of document.querySelectorAll("#face button")) b.setAttribute("aria-pressed", b.dataset.id === id); });
-document.querySelector("#face button").setAttribute("aria-pressed", "true");
-
-const size = () => { const { clientWidth: w, clientHeight: h } = stage; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); };
-new ResizeObserver(size).observe(stage); size();
-const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-let last = performance.now();
-renderer.setAnimationLoop((now) => {
-  const dt = Math.min((now - last) / 1000, 0.1); last = now;
-  if (vrm) {
-    const t = now / 1000, m = vrm.expressionManager;
-    if (!still) {
-      vrm.humanoid.getNormalizedBoneNode("spine").rotation.y = Math.sin(t * 0.8) * 0.06;
-      vrm.humanoid.getNormalizedBoneNode("head").rotation.y = Math.sin(t * 0.55) * 0.14;
-      m.setValue("blink", t % 4 < 0.14 ? 1 : 0);
-    }
-    for (const [id] of FACES) if (id !== "neutral") m.setValue(id, id === face ? 1 : 0);
-    vrm.update(dt);
-  }
-  controls.update();
-  renderer.render(scene, camera);
-});
-show("singer");
-</script>
+<script type="module" src="../gallery.js"></script>
 </body>
 </html>

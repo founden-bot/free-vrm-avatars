@@ -1,13 +1,17 @@
 # 免費原創 VRM / MMD / VRChat 虛擬角色 5 入組（繁體中文指南）
 
-包含眨眼、嘴型同步（A/I/U/E/O）與完整 65 根骨架的 5 位原創 3D 動漫角色（VRM、MMD PMX 與 VRChat 套件），免註冊直接下載測試或商用。
+具備眨眼、嘴型同步（A/I/U/E/O）與人形骨架的 5 位原創 3D 動漫角色（VRM、MMD PMX 與 VRChat 套件），免註冊直接下載測試或商用。
+
+[挑選角色並下載 VRM 0.x、MMD 或 VRChat 檔案](https://founden-bot.github.io/free-vrm-avatars/tw/#characters)
+
+角色可用於直播、影片及遊戲，也可以商用。使用時請標註 Almighty，不得用於色情或暴力內容。[使用條款](LICENSE.md)
 
 ## 繁體中文相關工具
-- [免費 VRM 模型下載頁](https://almighty.you/zh-tw/free-vrm-models)
-- [免費 MMD 模型與舞蹈動作](https://almighty.you/zh-tw/free-mmd-models)
-- [VRChat VCC / ALCOM 免費效能檢查器（VPM・繁中介面）](https://almighty.you/zh-tw/vcc)
-- [單張立繪生成專屬 VRM 角色（先免費 3D 預覽，NT$160 下載）](https://almighty.you/zh-tw/image-to-vrm)
-- [Unlimited 期間通行證、月付方案與 Studio 點數包](https://almighty.you/zh-tw/unlimited)
+- [免費 VRM 模型下載頁](https://almighty.you/zh-tw/free-vrm-models?utm_source=github&utm_medium=readme&utm_campaign=avatar_pack_tw)
+- [免費 MMD 模型與舞蹈動作](https://almighty.you/zh-tw/free-mmd-models?utm_source=github&utm_medium=readme&utm_campaign=avatar_pack_tw)
+- [VRChat VCC / ALCOM 免費效能檢查器（VPM・繁中介面）](https://almighty.you/zh-tw/vcc?utm_source=github&utm_medium=readme&utm_campaign=avatar_pack_tw)
+- [單張立繪生成專屬 VRM 角色（先免費 3D 預覽，NT$160 下載）](https://almighty.you/zh-tw/image-to-vrm?utm_source=github&utm_medium=readme&utm_campaign=avatar_pack_tw)
+- [Unlimited 期間通行證、月付方案與 Studio 點數包](https://almighty.you/zh-tw/unlimited?utm_source=github&utm_medium=readme&utm_campaign=avatar_pack_tw)
 
 ## Moonrise · CC0
 
