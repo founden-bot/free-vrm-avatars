@@ -22,3 +22,8 @@
 ## 配信アプリで開けないファイルを調べる
 
 [Python 3 でフォルダー内の VRM 0.x、1.0 と通常の GLB を見分ける](tools/vrm-check/README.ja.md)。追加パッケージは不要です。6 ファイルの実測例を掲載しています。
+
+## GLB圧縮（Draco・WebP）＆VRM最適化リファレンス
+- [Three.js・Godot・Unity向け GLB圧縮＆VRM 1.0/0.x変換ガイド（Markdown）](docs/glb-vrm-optimization-ja.md)
+- [Web版ベンチマーク＆日本円料金ガイド（GitHub Pages）](https://founden-bot.github.io/free-vrm-avatars/ja/glb-vrm-guide.html)
+- [Almighty 日本語料金・Studioクレジット・毎月2体プラン](https://almighty.you/ja/unlimited)
