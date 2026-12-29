@@ -7,4 +7,10 @@
 - [無料 MMD モデル・モーション配布](https://almighty.you/ja/free-mmd-models)
 - [VRChat VCC / ALCOM 無料アバターチェッカー（VPM・日本語UI）](https://almighty.you/ja/vcc)
 - [イラスト1枚から自分のVRMを作成（無料3Dプレビュー後に¥800）](https://almighty.you/ja/image-to-vrm)
-- [Unlimited パス・クレジット料金（¥160〜・買い切り）](https://almighty.you/ja/unlimited)
+- [Unlimitedの期間パス・月額プランとStudioのクレジット](https://almighty.you/ja/unlimited)
+
+## Moonrise · CC0
+
+[ライブステージGLBとフィギュア用STLを無料でダウンロード](https://founden-bot.github.io/free-vrm-avatars/ja/moonrise/)
+
+自分のキャラクターをステージで撮影するためのGLBと、机に飾るための台座・肉厚ゲージのSTLです。アバターは含みません。

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星のライブステージとフィギュア台座 | Moonrise · Almighty</title>
+<meta name="description" content="自分のキャラクターをステージで撮影するためのGLBと、机に飾るための台座・肉厚ゲージのSTLです。アバターは含みません。"><link rel="canonical" href="https://founden-bot.github.io/free-vrm-avatars/ja/moonrise/">
+<link rel="alternate" hreflang="ja" href="https://founden-bot.github.io/free-vrm-avatars/ja/moonrise/"><link rel="alternate" hreflang="zh-Hant" href="https://founden-bot.github.io/free-vrm-avatars/tw/moonrise/">
+<meta property="og:image" content="https://founden-bot.github.io/free-vrm-avatars/moonrise/stage.png"><meta property="og:title" content="星のライブステージとフィギュア台座"><meta property="og:description" content="自分のキャラクターをステージで撮影するためのGLBと、机に飾るための台座・肉厚ゲージのSTLです。アバターは含みません。">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#171717;background:#fff;font:16px/1.76 system-ui,sans-serif}main{max-width:720px;margin:auto;padding:20px 18px 58px}h1,h2{line-height:1.45;text-wrap:balance}h1{font-size:clamp(1.7rem,5vw,2.1rem);margin:.3em 0}h2{margin:1.6em 0 .4em;font-size:1.32rem}p{margin:.4em 0 1em}a{color:inherit;text-underline-offset:.25em}nav,.actions{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap}nav{justify-content:space-between;margin-bottom:26px}.actions a,nav a{display:inline-flex;min-height:44px;align-items:center}.eyebrow{font-size:.85rem;letter-spacing:.13em;color:#444}#stage{width:100%;aspect-ratio:5/4;max-height:410px;border-radius:20px;overflow:hidden;background:#f6f6f6}#stage img,canvas{display:block;width:100%;height:100%;object-fit:contain;touch-action:pan-y}#status{font-size:.87rem;color:#484848;margin:.4em 0 .9em}.primary{background:#171717;color:white;padding:10px 18px;text-decoration:none;border-radius:12px;font-weight:500}.print{display:block;width:min(100%,430px);border-radius:14px}.tag{display:inline-block;font-size:.95rem;background:#f5f5f5;border-radius:8px;padding:3px 8px;overflow-wrap:anywhere}a:focus-visible{outline:2px solid currentColor;outline-offset:3px}small{display:block;margin-top:22px;border-top:1px solid #ddd;padding-top:18px}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/","@pixiv/three-vrm":"https://cdn.jsdelivr.net/npm/@pixiv/three-vrm@3.7.0/lib/three-vrm.module.js"}}</script>
+</head>
+<body><main>
+<nav><a href="../">無料のアバター5体</a><a href="../../tw/moonrise/" lang="zh-Hant">繁體中文</a></nav>
+<div class="eyebrow">ALMIGHTY 3D / MOONRISE</div>
+<h1>星のライブステージとフィギュア台座</h1>
+<p>自分のキャラクターをステージで撮影するためのGLBと、机に飾るための台座・肉厚ゲージのSTLです。アバターは含みません。</p>
+<div id="stage"><img src="../../moonrise/stage.png" alt="星のライブステージとフィギュア台座" width="2048" height="1639"></div>
+<p id="status">直径約2.92m。中央の床面が原点です。</p>
+<div class="actions"><a class="primary" download href="../../moonrise/Moonrise-CC0.zip">3点と説明書を無料で保存（ZIP）</a><a download href="../../moonrise/moonrise.glb">ステージのみ（GLB）</a></div>
+<h2>アバターと一緒に撮影する</h2>
+<p>Blenderでキャラクターを開き、「ファイル」から「インポート」→「glTF 2.0」を選んでステージを追加します。足裏を原点に合わせ、スピーカーの正面にカメラを置きます。頭と星が重なる場合はカメラの高さを少し変えてください。</p>
+<div class="actions"><a href="https://almighty.you/ja/vrm-poser?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=moonrise_ja">VRMのポーズをブラウザで試す</a><a href="https://almighty.you/ja/image-to-vrm?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=moonrise_ja">イラストからVRMを作る</a><a href="https://almighty.you/ja/vcc?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=moonrise_ja">VRChatで使う前に確認</a></div>
+<h2>台座を印刷する前に</h2>
+<img class="print" src="../../moonrise/gauge.png" width="1000" height="640" alt="6枚の壁と3つの穴があるテストゲージ">
+<p>穴が右に来る向きで、左から壁の厚さは0.6、0.8、1.2、1.6、2、3mm。続く穴の直径は2、3、4mmです。まず実際に使う材料と積層ピッチでゲージだけを試し刷りします。細い壁が消える場合は、スライサーのプレビューで造形経路を確認します。</p>
+<img class="print" src="../../moonrise/base.png" width="1000" height="640" alt="中央に穴のある丸台座">
+<p>丸台座は直径60mm、全高10mm、中央の貫通穴は直径3mm。ゲージの3mm穴で軸のはまり具合を確認してください。STLは単位をmm、倍率を100％にして平らな面を下にします。</p>
+<div class="actions"><a href="https://almighty.you/ja/stl-repair?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=moonrise_ja">STLを確認・修復する</a></div>
+<h2>制作を続けるとき</h2>
+<p>この3点は無料です。新しい小物を作る場合はStudioのクレジットを使います。毎日たくさんのファイルを変換する場合はUnlimitedの期間パスと月額プランがあります。</p>
+<a href="https://almighty.you/ja/unlimited?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=moonrise_ja">StudioとUnlimitedの料金を確認</a>
+<small>同梱のGLBとSTLはCC0。改変・商用利用も自由です。形状はプログラムで作成し、コードと解説には生成AIを使用しています。</small>
+</main><script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+const host=document.getElementById('stage');
+try {
+ const gltf=await new GLTFLoader().loadAsync('../../moonrise/moonrise.glb');
+ const r=new THREE.WebGLRenderer({antialias:true,alpha:true});
+ r.setPixelRatio(Math.min(2,window.devicePixelRatio));
+ r.toneMapping=THREE.ACESFilmicToneMapping;
+ const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(33,1,.05,30);
+ const env=new RoomEnvironment(),gen=new THREE.PMREMGenerator(r);
+ scene.environment=gen.fromScene(env,.04).texture;scene.environmentIntensity=.68;
+ gen.dispose();env.dispose();
+ const sun=new THREE.DirectionalLight(0xffefe0,2.2);sun.position.set(-2.2,4.5,3.2);
+ scene.add(sun,gltf.scene);
+ const canvas=r.domElement;canvas.setAttribute('role','img');canvas.setAttribute('aria-label','舞台を回転して見る');
+ const ctl=new OrbitControls(camera,canvas);
+ ctl.enablePan=false;ctl.enableZoom=false;ctl.maxPolarAngle=Math.PI/2;ctl.target.set(0,.79,0);
+ camera.position.set(1.14,2.18,6.08);ctl.update();
+ function draw(){r.render(scene,camera)}
+ function size(){const w=host.clientWidth,h=host.clientHeight;r.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();draw()}
+ size();host.replaceChildren(canvas);new ResizeObserver(size).observe(host);ctl.addEventListener('change',draw);
+ document.getElementById('status').textContent='ドラッグで回転できます。 '+document.getElementById('status').textContent;
+}catch{ /* The rendered preview and the downloads also work without WebGL. */ }
+</script></body></html>

@@ -128,3 +128,9 @@ With Almighty you add a drawing, a portrait or a few words, see the finished cha
 Flat characters that talk, for videos and OBS: [five free sprite sets](https://github.com/founden-bot/free-ugoku-tachie) with PSD layers and transparent PNGs.
 
 More free characters: [VRM](https://almighty.you/free-vrm-models), [VRChat](https://almighty.you/free-vrchat-avatars), [MMD](https://almighty.you/free-mmd-models), [PNGTuber](https://almighty.you/free-pngtuber-models).
+
+## Moonrise · CC0
+
+Download the concert stage GLB and two companion 3D printing files. The props are CC0. The characters retain their own licenses.
+
+[日本語](https://founden-bot.github.io/free-vrm-avatars/ja/moonrise/) · [繁體中文](https://founden-bot.github.io/free-vrm-avatars/tw/moonrise/)

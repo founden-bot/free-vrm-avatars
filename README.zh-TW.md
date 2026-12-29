@@ -7,4 +7,10 @@
 - [免費 MMD 模型與舞蹈動作](https://almighty.you/zh-tw/free-mmd-models)
 - [VRChat VCC / ALCOM 免費效能檢查器（VPM・繁中介面）](https://almighty.you/zh-tw/vcc)
 - [單張立繪生成專屬 VRM 角色（先免費 3D 預覽，NT$160 下載）](https://almighty.you/zh-tw/image-to-vrm)
-- [Unlimited 通行證與新台幣點數包（NT$33 起・買斷）](https://almighty.you/zh-tw/unlimited)
+- [Unlimited 期間通行證、月付方案與 Studio 點數包](https://almighty.you/zh-tw/unlimited)
+
+## Moonrise · CC0
+
+[免費下載演唱會舞台 GLB、公仔底座與試印片 STL](https://founden-bot.github.io/free-vrm-avatars/tw/moonrise/)
+
+用 GLB 幫自己的角色拍舞台照，或下載 STL 列印桌上公仔底座與測試片。壓縮檔沒有附角色。
