@@ -14,3 +14,7 @@
 [免費下載演唱會舞台 GLB、公仔底座與試印片 STL](https://founden-bot.github.io/free-vrm-avatars/tw/moonrise/)
 
 用 GLB 幫自己的角色拍舞台照，或下載 STL 列印桌上公仔底座與測試片。壓縮檔沒有附角色。
+
+## 本機檢查 VRM 版本
+
+[用 Python 3 辨識 VRM 0.x、VRM 1.0 和普通 GLB](tools/vrm-check/) ・免安裝套件，附六組實測結果。
