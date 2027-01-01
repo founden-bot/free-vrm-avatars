@@ -6,6 +6,14 @@
 
 配信やゲームなど、商用利用も可能です。キャラクターには「Almighty」とクレジットを入れてください。性的・暴力的な用途は認めていません。[利用条件](LICENSE.md)
 
+## シンガーの新衣装
+
+![クリーム色と緑の衣装のシンガーと、濃紺のジャケットを着た同じシンガー。目の高さは同じ](images/singer-outfits.jpg)
+
+[singer-stage.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/singer-stage.vrm)（3.6 MB）は、`singer.vrm`と差し替えて使えるステージ衣装です。どちらもVRM 0.xで、目の高さ（約138cm）と、表情の名前・順番が同じです。配信ソフトで付けた小物は、位置を一度確認してください。
+
+いつもの配信アバターでも試せます：[ご自分の.vrmと新しい見た目を並べて確認](https://almighty.you/ja/vtuber-new-outfit?utm_source=github&utm_medium=readme&utm_campaign=second_outfit)。ファイルはブラウザの外に送られません。
+
 ## 無料素材と制作ツール
 - [無料 VRM モデル配布ページ](https://almighty.you/ja/free-vrm-models?utm_source=github&utm_medium=readme&utm_campaign=avatar_pack_ja)
 - [無料 MMD モデル・モーション配布](https://almighty.you/ja/free-mmd-models?utm_source=github&utm_medium=readme&utm_campaign=avatar_pack_ja)

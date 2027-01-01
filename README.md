@@ -22,6 +22,21 @@ They were made with AI on [almighty.you](https://almighty.you/image-to-vrm), eac
 
 The two sheep are dressed for 2027, the Year of the Sheep.
 
+### The singer has a second outfit for one show
+
+![The singer in her cream and green dress, and beside her the same singer in a midnight blue jacket with silver stars, their eyes on one line](images/singer-outfits.jpg)
+
+**[singer-stage.vrm](https://github.com/founden-bot/free-vrm-avatars/raw/main/avatars/singer-stage.vrm)** (3.6 MB) goes in the place of `singer.vrm` for a special broadcast. It was made from one picture of her and a sentence about the clothes, then fitted to her first file:
+
+- **Camera:** the eyes of both files stand at 1.38 m.
+- **Expression keys:** every expression name of `singer.vrm` is in it, in the same order, with *Surprised* added at the end.
+- **Lip sync and blinking:** the same five mouth shapes and blinks.
+- **Hair and clothes:** they sway with physics of their own.
+
+Props you attach in your program, a microphone for example, need their place checked on the new body. We read the file with three-vrm and the glTF validator (0 errors). Load it in your own program before the day of the show.
+
+The same can be done with the avatar you already stream with: **[try a new look beside your own .vrm](https://almighty.you/vtuber-new-outfit)**. Your file stays in your browser, and you see what carries over before you pay for anything.
+
 - **The .vrm** is VRM 0.x, the version most VTuber apps load. It has a full humanoid skeleton with every finger, blinking, the five mouth shapes A I U E O, four moods, and spring bones, so hair and loose clothes sway.
 - **The MMD zip** holds a PMX 2.0 model with standard Japanese bone names, leg and toe IK, finger bones and morphs for the eyes and mouth, so it dances to the .vmd motions you already have.
 - **The VRChat zip** holds an FBX for PC, a second one with 9,771 to 9,776 triangles for Quest and phones, 15 visemes, and a text file with every upload step.
@@ -63,6 +78,8 @@ const url = "https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main
 const { userData: { vrm } } = await loader.loadAsync(url);
 VRMUtils.rotateVRM0(vrm); // VRM 0.x faces the other way
 scene.add(vrm.scene);
+vrm.scene.updateMatrixWorld(true);
+vrm.springBoneManager?.reset(); // start the hair and skirt from the new direction
 
 // in the render loop
 vrm.expressionManager.setValue("happy", 1);
@@ -79,7 +96,7 @@ vrm.update(clock.getDelta()); // moves the hair and clothes too
 
 A picture that stops at the waist is enough: the character is first drawn head to toe, from the front, the side and the back, and the 3D model is built from those drawings.
 
-What to expect: the clothes and the body are one surface, so an outfit cannot be taken off or swapped. Fine patterns are simplified.
+What to expect: the clothes and the body are one surface, so an outfit cannot be taken off. Another outfit is another file, like [the singer's](#the-singer-has-a-second-outfit-for-one-show). Fine patterns are simplified.
 
 ## A VRM avatar of your own character
 

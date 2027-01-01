@@ -55,6 +55,8 @@ async function show(row) {
     vrm.scene.traverse((o) => { o.frustumCulled = false; });
     const bone = (n) => vrm.humanoid.getNormalizedBoneNode(n);
     bone("leftUpperArm").rotation.z = -1.15 * side(); bone("rightUpperArm").rotation.z = 1.15 * side();
+    // The physics took their start from before the turn and the pose: without this a skirt first swings through the legs.
+    vrm.humanoid.update(); vrm.scene.updateMatrixWorld(true); vrm.springBoneManager?.reset();
     scene.add(vrm.scene);
     const h = new THREE.Box3().setFromObject(vrm.scene).max.y;
     controls.target.set(0, h * 0.5, 0);

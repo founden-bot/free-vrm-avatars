@@ -21,6 +21,26 @@
     "creator_url": "https://almighty.you"
   },
   {
+    "id": "almighty-singer-stage",
+    "name": "Singer, stage outfit",
+    "description": "The singer in a short midnight blue jacket with silver stars, a navy pleated skirt and silver boots. Same eye height and expression names as singer.vrm.",
+    "format": "VRM",
+    "vrm_version": "0.x",
+    "model_file_url": "https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/avatars/singer-stage.vrm",
+    "thumbnail_url": "https://raw.githubusercontent.com/founden-bot/free-vrm-avatars/main/images/singer-stage.jpg",
+    "file_bytes": 3586088,
+    "triangles": 56204,
+    "joints": 85,
+    "height_m": 1.53,
+    "made_with_ai": true,
+    "made_from": "one picture of Singer and one sentence",
+    "license": "Commercial use, changes and redistribution allowed. Credit Almighty. No sexual or violent content.",
+    "license_url": "https://github.com/founden-bot/free-vrm-avatars/blob/main/LICENSE.md",
+    "creator": "Almighty",
+    "creator_url": "https://almighty.you",
+    "outfit_of": "almighty-singer"
+  },
+  {
     "id": "almighty-mage",
     "name": "Silver mage",
     "description": "Silver hair, round glasses and a long dark blue robe with stars.",
