@@ -155,3 +155,10 @@ Download the concert stage GLB and two companion 3D printing files. The props ar
 ## App Compatibility Matrix (VSeeFace, Warudo, VNyan, VMagicMirror, Animaze, cluster, VirtualCast, VRChat)
 
 See the live interactive compatibility table at [https://founden-bot.github.io/free-vrm-avatars/apps.html](https://founden-bot.github.io/free-vrm-avatars/apps.html) or open your app's tested starter pack directly: [VSeeFace](https://almighty.you/vseeface-avatars), [Warudo](https://almighty.you/warudo-avatars), [VNyan](https://almighty.you/vnyan-avatars), [VMagicMirror](https://almighty.you/vmagicmirror-avatars), [Animaze](https://almighty.you/animaze-avatars), [cluster](https://almighty.you/cluster-avatars), [VirtualCast](https://almighty.you/virtualcast-avatars), [VRChat](https://almighty.you/free-vrchat-avatars).
+
+
+## Verify Any VRM 0.x / 1.0, VRMA, GLB, or MMD PMX Avatar (Zero Dependencies)
+
+Run our MIT Node.js binary validator (`scripts/check-avatar.mjs`) to verify triangle counts, material slots, 52 humanoid bones, blink & 5-vowel lip-sync, and VRChat PC/Quest ranks in under 50 ms:
+- CLI source & tests: https://github.com/founden-bot/image-to-vrm-vrchat-mmd-guide/blob/main/scripts/check-avatar.mjs
+- Live 2027 Benchmark (9 measured CC0 models) & 4-Language Spec: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/vrm-pmx-validator-2027/
