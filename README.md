@@ -162,3 +162,9 @@ See the live interactive compatibility table at [https://founden-bot.github.io/f
 Run our MIT Node.js binary validator (`scripts/check-avatar.mjs`) to verify triangle counts, material slots, 52 humanoid bones, blink & 5-vowel lip-sync, and VRChat PC/Quest ranks in under 50 ms:
 - CLI source & tests: https://github.com/founden-bot/image-to-vrm-vrchat-mmd-guide/blob/main/scripts/check-avatar.mjs
 - Live 2027 Benchmark (9 measured CC0 models) & 4-Language Spec: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/vrm-pmx-validator-2027/
+
+
+### Live2D Layered PSD (8BPS) Validator & 2027 VTuber Benchmark (EN / JA / KO)
+- Zero-dependency Live2D Cubism PSD checker (MIT): https://github.com/founden-bot/image-to-vrm-vrchat-mmd-guide/blob/main/scripts/check-live2d-psd.mjs
+- Verified 20-layer CC0 Live2D PSD & VRM/VRChat benchmarks: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/live2d-vrm-vtuber-2027/
+- 6 Free CC0 Live2D Practice PSDs: https://almighty.you/free-live2d-psd | Picture to Live2D PSD ($5 look-first): https://almighty.you/image-to-live2d
